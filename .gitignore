@@ -1,0 +1,31 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Secrets and credentials
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Private user data
+/reports/
+/exports/
+/logs/
+/backups/
+/test_lab/
+/quarantine/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Virtual environments
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db

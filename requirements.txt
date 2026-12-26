@@ -1,0 +1,2 @@
+# NEXORIS V1.0 core uses Python standard-library modules.
+# No third-party packages are required for the Malware Defense Center.
